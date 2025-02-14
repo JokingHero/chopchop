@@ -7,3 +7,6 @@ config_local.json
 featurization.pyc
 chopchop.pyc
 /models/inDelphi-model/*.pyc
+CRISPRoff/*.pyc
+*.pyc
+__pycache__/
